@@ -25,7 +25,7 @@ Showcasing projects, skills, and case studies in Data Analytics.
 
 ## 📂 Projects
 Here are some of my featured projects (more coming soon!):
-1. **[Excel Sales Dashboard](#)** – Interactive dashboard for sales performance.
+1. **[Excel Sales Dashboard](#)** (https://github.com/abhishekkendree/Superstore-Sales-Analysis) – Interactive dashboard for sales performance.
 2. **[SQL Business Queries](#)** – Solving real-world business problems with SQL.
 3. **[Power BI Marketing Report](#)** – Visualizing marketing data for insights.
 4. **[E-commerce Data Analysis](#)** – End-to-end analysis project.
